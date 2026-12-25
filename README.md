@@ -28,4 +28,5 @@ git config core.hooksPath .githooks
 ## Legal
 
 Unofficial and not affiliated with Crows Crows Crows, Galactic Cafe or Unity.
-No licence has been chosen yet, so all rights are reserved for now.
+Our own scripts and notes are under the [MIT licence](LICENSE). It does not cover
+the game, Unity or any other third-party software.
