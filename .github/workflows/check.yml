@@ -1,0 +1,11 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_clean.py --head
+      - run: pipx run mypy --strict scripts
