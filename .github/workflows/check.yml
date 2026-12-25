@@ -6,6 +6,7 @@ jobs:
   clean:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/check_clean.py --head
-      - run: pipx run mypy --strict scripts
+      - run: MYPYPATH=scripts pipx run mypy --strict scripts tests
+      - run: python3 -m unittest discover -s tests
